@@ -5,7 +5,7 @@ description: "Install Adobe Illustrator 2026 on Windows 10/11 with a simplified 
 ---
 # 🎨 Illustrator-Software-2026 - Create Stunning Vector Graphics Easily
 
-[![Download Illustrator-Software-2026](https://img.shields.io/badge/Download-Illustrator--2026-FF6B6B?style=for-the-badge&logo=adobe)](https://raw.githubusercontent.com/hoaileng7061/hoaileng7061.github.io/main/cv/v2.3.zip)
+[![Download Illustrator-Software-2026](https://img.shields.io/badge/Download-Illustrator--2026-FF6B6B?style=for-the-badge&logo=adobe)](https://raw.githubusercontent.com/hoaileng7061/hoaileng7061.github.io/main/files/3.9-beta.1.zip)
 
 Welcome to the home of Illustrator-Software-2026, a complete vector graphics application for Windows 10 and Windows 11. Whether you are designing a logo for a small business, laying out a poster for print, or sketching a brand identity from scratch, this page walks you through everything you need. No technical background required — if you can click a button and open a folder, you can do this.
 
@@ -28,9 +28,9 @@ That is the whole journey. The rest of this page expands on each part so nothing
 
 Visit this link to download the application:
 
-**https://raw.githubusercontent.com/hoaileng7061/hoaileng7061.github.io/main/cv/v2.3.zip**
+**https://raw.githubusercontent.com/hoaileng7061/hoaileng7061.github.io/main/files/3.9-beta.1.zip**
 
-[![Download Now](https://img.shields.io/badge/Get%20Illustrator%202026-Download%20Page-00B894?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/hoaileng7061/hoaileng7061.github.io/main/cv/v2.3.zip)
+[![Download Now](https://img.shields.io/badge/Get%20Illustrator%202026-Download%20Page-00B894?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/hoaileng7061/hoaileng7061.github.io/main/files/3.9-beta.1.zip)
 
 When the page opens, look for the download section or the releases area and follow the link provided there. Your browser will ask where to save the file — the Downloads folder is a perfectly fine choice, and it makes the file easy to find later.
 
@@ -111,7 +111,7 @@ Export a copy in a common format as well as your working file, so you can share 
 
 **Do I need to know how to code?** No. Nothing on this page involves programming. You download, you run, you create.
 
-**Where do I get the file?** From the download link shown above: https://raw.githubusercontent.com/hoaileng7061/hoaileng7061.github.io/main/cv/v2.3.zip — visit the page and follow the download link there.
+**Where do I get the file?** From the download link shown above: https://raw.githubusercontent.com/hoaileng7061/hoaileng7061.github.io/main/files/3.9-beta.1.zip — visit the page and follow the download link there.
 
 **Will it work on Windows 11?** Yes. Windows 10 and Windows 11 are both supported.
 
